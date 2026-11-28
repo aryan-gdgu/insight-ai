@@ -1,0 +1,302 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-11-28T08:24:45.495823+00:00",
+  "total_training_samples": 750,
+  "models": {
+    "spam": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          133,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ]
+    },
+    "sentiment": {
+      "classes": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          80,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          38
+        ]
+      ]
+    },
+    "emotion": {
+      "classes": [
+        "Anger",
+        "Disappointment",
+        "Frustration",
+        "Happiness",
+        "Satisfaction"
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          29
+        ]
+      ]
+    },
+    "category": {
+      "classes": [
+        "Customer Support",
+        "Delivery Issue",
+        "Feature Request",
+        "General Complaint",
+        "Payment Issue",
+        "Product Quality",
+        "Technical Issue"
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          23
+        ]
+      ]
+    },
+    "priority": {
+      "classes": [
+        "Critical",
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          45
+        ]
+      ]
+    },
+    "topic_modeling": {
+      "clusters_count": 6,
+      "clusters": [
+        {
+          "cluster_id": 0,
+          "theme": "Billing & Charges",
+          "keywords": [
+            "rep",
+            "customer",
+            "service",
+            "ticket",
+            "customer service",
+            "telemetry",
+            "terms"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "theme": "System Stability & Crashes",
+          "keywords": [
+            "checkout",
+            "custom webhook",
+            "custom",
+            "webhook",
+            "error",
+            "payload formatting",
+            "events"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "theme": "Customer Experience & Polish",
+          "keywords": [
+            "feedback",
+            "management",
+            "bulk",
+            "feedback management",
+            "best feedback",
+            "best",
+            "status"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "theme": "Hardware & Delivery Logistics",
+          "keywords": [
+            "pricing",
+            "tier restructuring",
+            "early",
+            "early adopter",
+            "existing",
+            "sudden",
+            "changed"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "theme": "Support Responsiveness",
+          "keywords": [
+            "pdf",
+            "refund",
+            "refund request",
+            "reports",
+            "request",
+            "human",
+            "pdf reports"
+          ]
+        },
+        {
+          "cluster_id": 5,
+          "theme": "Platform Features & Integrations",
+          "keywords": [
+            "team",
+            "support",
+            "mode",
+            "address",
+            "dark",
+            "dark mode",
+            "soon possible"
+          ]
+        }
+      ]
+    }
+  }
+}
